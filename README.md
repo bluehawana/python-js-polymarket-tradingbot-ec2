@@ -35,7 +35,7 @@ Industry-grade automated trading bot for Polymarket prediction markets, followin
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/bluehawana/python-polymarket-tradingbot.git
+git clone https://github.com/bluehawana/python-js-polymarket-tradingbot-ec2.git
 cd python-polymarket-tradingbot
 npm install
 ```
@@ -141,7 +141,7 @@ pm2 startup
 ```bash
 # Clone your repo
 cd ~
-git clone https://github.com/bluehawana/python-polymarket-tradingbot.git
+git clone https://github.com/bluehawana/python-js-polymarket-tradingbot-ec2.git
 cd python-polymarket-tradingbot
 
 # Install dependencies
