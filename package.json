@@ -1,0 +1,51 @@
+{
+    "name": "polymarket-clawdbot-trader",
+    "version": "2.0.0",
+    "description": "24/7 Polymarket Trading System with Telegram Bot Control",
+    "main": "polymarket-trader.js",
+    "scripts": {
+        "start": "node clawdbot-polymarket-agent.js",
+        "start:continuous": "node clawdbot-polymarket-agent.js --continuous",
+        "btc": "node btc-15min-trader.js",
+        "btc:live": "node btc-15min-trader.js --continuous",
+        "test": "node polymarket-trader.js",
+        "balance": "node -e 'require(\"./polymarket-trader\").PolymarketTrader.prototype.initialize().then(t => t.getBalance())'",
+        "markets": "node -e 'require(\"./polymarket-trader\").PolymarketTrader.prototype.initialize().then(t => t.getMarkets(10))'",
+        "telegram": "node polymarket-telegram-bot.js",
+        "strategies": "node polymarket-focused-strategies.js",
+        "strategies:btc": "node polymarket-focused-strategies.js --btc",
+        "strategies:cl": "node polymarket-focused-strategies.js --cl",
+        "strategies:continuous": "node polymarket-focused-strategies.js --continuous",
+        "arb": "node polymarket-arbitrage-bot.js",
+        "arb:continuous": "node polymarket-arbitrage-bot.js --continuous",
+        "btc15": "node btc-15min-arbitrage.js",
+        "btc15:live": "node btc-15min-arbitrage.js --continuous",
+        "btc15:strategy": "node btc-15min-strategy.js",
+        "sdk": "node polymarket-strategy-sdk.js",
+        "backtest": "node polymarket-strategy-sdk.js --backtest"
+    },
+    "keywords": [
+        "polymarket",
+        "trading",
+        "bot",
+        "ai",
+        "clawdbot",
+        "prediction-markets",
+        "telegram",
+        "automated-trading",
+        "btc",
+        "champions-league"
+    ],
+    "author": "Harvad Lee",
+    "license": "MIT",
+    "dependencies": {
+        "@polymarket/clob-client": "^5.0.0",
+        "axios": "^1.6.0",
+        "dotenv": "^16.3.1",
+        "ethers": "^5.7.2",
+        "node-telegram-bot-api": "^0.66.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.2"
+    }
+}

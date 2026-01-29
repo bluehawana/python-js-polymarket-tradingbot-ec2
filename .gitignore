@@ -1,0 +1,80 @@
+# ═══════════════════════════════════════════════════════════════════
+# GITIGNORE - Polymarket Trading Bot
+# ═══════════════════════════════════════════════════════════════════
+# CRITICAL: Prevents sensitive credentials from being pushed to Git
+# ═══════════════════════════════════════════════════════════════════
+
+# ═══ CRITICAL SECURITY FILES ═══
+.env
+.env.*
+!.env.example
+
+# Private keys & credentials
+*.pem
+*.key
+client_secret*.json
+pairingkeys/
+
+# ═══ LOGS & DATA ═══
+*.log
+*-log.txt
+logs/
+!UPGRADE_SUMMARY.txt
+!newdocformmoondev.txt
+DRY_RUN_TEST_LOG.md
+
+# Test data
+backtest-data/
+*.csv
+*.json
+!package.json
+!package-lock.json
+
+# ═══ NODE.JS ═══
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ═══ SYSTEM FILES ═══
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ═══ IDE & EDITORS ═══
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ═══ PYTHON (if using backtesting) ═══
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+
+# ═══ TEMPORARY FILES ═══
+tmp/
+temp/
+*.tmp
+
+# ═══ DEPLOYMENT ═══
+.deployment
+deploy.sh
+
+# ═══ TESTING ═══
+coverage/
+.nyc_output/
+test-results/
+
+# ═══ MISC ═══
+*.bak
+*.swn
+*.orig
